@@ -1,0 +1,47 @@
+.shortcut-figure { width: min(100%, 580px); margin-block: 12px 18px; }
+.shortcut-figure svg { display: block; width: 100%; }
+.shortcut-figure figcaption { margin-inline: 0; max-width: 60ch; }
+.shortcut-track { fill: none; stroke: #e2eaf2; stroke-width: 19; stroke-linejoin: round; }
+.shortcut-busy-link, .shortcut-fixed-link, .shortcut-connector, .shortcut-proposed, .shortcut-arrow {
+  fill: none; stroke-linecap: round;
+}
+.shortcut-busy-link { stroke: var(--blue); }
+.shortcut-fixed-link { stroke: #657586; }
+.shortcut-connector, .shortcut-arrow { stroke: #31475e; }
+.shortcut-arrow { stroke-width: 2.5; }
+.shortcut-connector + .shortcut-arrow { fill: #31475e; stroke: none; }
+.shortcut-proposed { stroke: #657586; stroke-dasharray: 4 6; }
+.shortcut-junctions { fill: #fff; stroke: #31475e; stroke-width: 2; }
+.shortcut-labels { fill: #293039; text-anchor: middle; font-size: 20px; font-weight: 620; }
+.shortcut-connector-label { text-anchor: start; font-size: 18px; }
+.shortcut-demand { font-weight: 650; margin-bottom: 0; }
+.shortcut-controls { max-width: 580px; }
+.shortcut-controls label { font-weight: 600; }
+.shortcut-measurements dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
+  gap: 12px 16px;
+  margin: 10px 0 18px;
+}
+.shortcut-measurements .note { font-variant-numeric: tabular-nums; }
+.shortcut-measurements dt { font-size: .9rem; color: var(--muted); }
+.shortcut-measurements dd { margin: 0; font-variant-numeric: tabular-nums; }
+.shortcut-measurements dd:first-of-type { font-size: 1.3rem; font-weight: 650; }
+.shortcut-measurements dd + dd { font-size: .86rem; }
+.shortcut-evidence { margin-block: 24px 18px; padding-left: 16px; border-left: 3px solid var(--blue); }
+.shortcut-evidence > :last-child { margin-bottom: 0; }
+.shortcut-source { margin-block: 16px; }
+.shortcut-source summary { min-height: 44px; padding-block: 10px; color: var(--blue); cursor: pointer; }
+.shortcut-source p { margin-bottom: 8px; }
+.shortcut-transfer-table { width: min(100%, 530px); border-collapse: collapse; margin-block: 16px; text-align: left; }
+.shortcut-transfer-table caption { color: var(--muted); text-align: left; font-size: .9rem; margin-bottom: 6px; }
+.shortcut-transfer-table th, .shortcut-transfer-table td { padding: 8px 8px 8px 0; border-bottom: 1px solid #e2eaf2; }
+.shortcut-transfer-table tbody { font-variant-numeric: tabular-nums; }
+
+@media (min-width: 850px) {
+  .shortcut-workbench { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 34%); gap: 30px; }
+}
+
+@media (max-width: 540px) {
+  .shortcut-transfer-table { font-size: .9rem; }
+}

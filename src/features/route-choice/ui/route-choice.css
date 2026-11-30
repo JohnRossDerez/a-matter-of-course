@@ -1,0 +1,26 @@
+.route-figure { max-width: 620px; margin-bottom: 16px; }
+.route-figure svg { display: block; width: 100%; fill: #293039; }
+.route-figure text { font: 600 17px "Segoe UI", sans-serif; text-anchor: middle; }
+.route-figure .route-endpoint { font-size: 15px; }
+.route-figure .route-track { fill: none; stroke: #e2eaf2; stroke-width: 20; stroke-linecap: round; }
+.route-figure .route-flow { fill: none; stroke: var(--blue); stroke-linecap: round; }
+.route-figure figcaption { margin-inline: 0; }
+.route-scene button[aria-pressed="true"] { color: #113e73; background: #d7e7f6; box-shadow: inset 0 -2px var(--blue); }
+.route-reading { font-variant-numeric: tabular-nums; }
+.route-measures { display: flex; flex-wrap: wrap; gap: 12px 28px; margin: 12px 0 20px; }
+.route-measures dt { color: var(--muted); }
+.route-measures dd { margin: 0; }
+.route-measures dd:first-of-type { font-size: 1.35rem; font-weight: 650; font-variant-numeric: tabular-nums; }
+.route-measures dd:last-of-type { font-size: .88rem; }
+.route-terms { margin-bottom: 16px; }
+.route-terms summary { color: var(--blue); cursor: pointer; }
+.route-terms p { margin-top: 10px; }
+.route-scene form { max-width: 690px; }
+.route-scene form > button { margin: 12px 0 8px; }
+.route-result { margin-block: 28px 20px; border-left: 3px solid var(--blue); padding-left: 18px; }
+.route-result > :last-child { margin-bottom: 0; }
+.route-result h3, .route-scene legend { scroll-margin-top: 18px; }
+.route-transfer-table { border-collapse: collapse; width: min(100%, 520px); margin: 0 0 14px; text-align: left; }
+.route-transfer-table caption { color: var(--muted); text-align: left; font-size: .9rem; }
+.route-transfer-table th, .route-transfer-table td { padding: 6px 8px 6px 0; border-bottom: 1px solid #e2eaf2; }
+.route-transfer-table td { font-variant-numeric: tabular-nums; }

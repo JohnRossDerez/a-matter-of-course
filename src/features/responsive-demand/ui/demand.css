@@ -1,0 +1,42 @@
+#demand-response { align-items: flex-start; }
+.demand-workbench { margin-block: 12px 20px; }
+.demand-chart { width: min(100%, 590px); margin-block: 10px 18px; }
+.demand-chart svg { display: block; width: 100%; height: auto; }
+.demand-chart figcaption { margin-inline: 0; max-width: 56ch; }
+.demand-chart text { fill: #293039; }
+.demand-gridline { stroke: #e1e8ef; }
+.demand-axis { fill: none; stroke: #657586; }
+.demand-tick, .demand-axis-title { font-size: 17px; }
+.demand-tick { text-anchor: middle; }
+.demand-tick-y, .demand-x-title { text-anchor: end; }
+.demand-axis-title { font-weight: 620; }
+.demand-road-original, .demand-road-improved, .demand-curve { fill: none; stroke-width: 3; }
+.demand-road-original { stroke: #697889; }
+.demand-road-improved { stroke: var(--blue); }
+.demand-curve { stroke: #a46713; stroke-dasharray: 8 6; }
+.demand-curve-label, .demand-point-label {
+  font-size: 18px;
+  font-weight: 620;
+  paint-order: stroke;
+  stroke: #fff;
+  stroke-width: 5;
+  stroke-linejoin: round;
+}
+.demand-curve-end { text-anchor: end; }
+.demand-guide { stroke: #6f839a; stroke-dasharray: 3 4; }
+.demand-point { fill: var(--blue); stroke: #fff; stroke-width: 1.8; }
+.demand-point-ring { fill: #fff; stroke: var(--blue); stroke-width: 1.5; }
+.demand-controls { margin-block: 12px; }
+.demand-current { margin-bottom: 10px; font-variant-numeric: tabular-nums; }
+.demand-result { margin-block: 24px 16px; border-left: 3px solid var(--blue); padding-left: 16px; }
+.demand-result > :last-child { margin-bottom: 0; }
+.demand-table { width: min(100%, 560px); border-collapse: collapse; margin-bottom: 16px; text-align: left; }
+.demand-table caption { color: var(--muted); font-size: .9rem; text-align: left; }
+.demand-table th, .demand-table td { padding: 8px 10px 8px 0; border-bottom: 1px solid #e2eaf2; }
+.demand-table td { font-variant-numeric: tabular-nums; }
+.demand-notes { margin-block: 12px 18px; }
+.demand-notes summary { min-height: 44px; padding-block: 10px; color: var(--blue); cursor: pointer; }
+
+@media (min-width: 850px) {
+  .demand-workbench { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 34%); gap: 28px; align-items: start; }
+}
