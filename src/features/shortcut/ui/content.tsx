@@ -71,7 +71,7 @@ export const researchNote = (
     <summary>A Philippine research connection</summary>
     <p>
       Dailisan, Balingit, and Lim used a synthetic road network to explore how changes to routes can affect public transport passengers.
-      {' '}<a href="https://proceedings.spp-online.org/article/view/SPP-2021-3C-03">Read the study</a>.
+      {' '}<a href="https://proceedings.spp-online.org/article/view/SPP-2021-3C-03" target="_blank" rel="noopener">Read the study</a>.
     </p>
   </details>
 );

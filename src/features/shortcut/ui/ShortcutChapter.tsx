@@ -40,7 +40,7 @@ export function ShortcutChapter({ readingMode, animate, activeScene, navigate, o
               {readingMode || prediction !== null ? (
                 <button onClick={() => navigate('shortcut-experiment')}>Compare the routes</button>
               ) : null}
-              <button className="text-button" onClick={onBack}>Revisit route choice</button>
+              <button className="text-button return-action" onClick={onBack}>Revisit route choice</button>
             </div>
           </div>
         </section>
@@ -55,7 +55,7 @@ export function ShortcutChapter({ readingMode, animate, activeScene, navigate, o
               {readingMode || attempt.kind === 'revealed' ? (
                 <button onClick={() => navigate('shortcut-transfer')}>Try fewer trips</button>
               ) : null}
-              <button className="text-button" onClick={() => navigate('shortcut-prediction')}>Revisit your prediction</button>
+              <button className="text-button return-action" onClick={() => navigate('shortcut-prediction')}>Revisit your prediction</button>
             </div>
           </div>
         </section>
@@ -67,8 +67,8 @@ export function ShortcutChapter({ readingMode, animate, activeScene, navigate, o
             <ShortcutTransfer answer={attempt.transferAnswer}
               onSubmit={answer => dispatch({ kind: 'submit-transfer', answer })} readingMode={readingMode} />
             <div className="actions">
-              {readingMode || attempt.transferAnswer !== null ? <button onClick={onNext}>Let the number of trips change</button> : null}
-              <button className="text-button" onClick={() => navigate('shortcut-experiment')}>Revisit the shortcut</button>
+              {readingMode || attempt.transferAnswer !== null ? <button className="chapter-next" onClick={onNext}>Let the number of trips change</button> : null}
+              <button className="text-button return-action" onClick={() => navigate('shortcut-experiment')}>Revisit the shortcut</button>
             </div>
           </div>
         </section>

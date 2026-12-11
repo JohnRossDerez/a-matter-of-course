@@ -52,7 +52,7 @@ export function DemandChapter({ readingMode, animate, activeScene, navigate, onO
               </div>
             </div>
             <div className="actions">
-              <button className="text-button" onClick={onBack}>Revisit the shortcut chapter</button>
+              <button className="text-button return-action" onClick={onBack}>Revisit the shortcut chapter</button>
             </div>
           </div>
         </section>
@@ -69,7 +69,7 @@ export function DemandChapter({ readingMode, animate, activeScene, navigate, onO
               {readingMode || canOpenDemandTransfer(attempt) ? (
                 <button onClick={() => navigate('demand-transfer')}>Compare trips across the network</button>
               ) : null}
-              <button className="text-button" onClick={() => navigate('demand-improvement')}>Revisit the road improvement</button>
+              <button className="text-button return-action" onClick={() => navigate('demand-improvement')}>Revisit the road improvement</button>
             </div>
           </div>
         </section>
@@ -82,8 +82,8 @@ export function DemandChapter({ readingMode, animate, activeScene, navigate, onO
               onAnswer={answer => dispatch({ kind: 'submit-transfer', answer })}
               onToggleResponse={toggleResponse} readingMode={readingMode} />
             <div className="actions">
-              {readingMode || attempt.transferAnswer !== null ? <button onClick={onNext}>Count the people making those trips</button> : null}
-              <button className="text-button" onClick={() => navigate('demand-response')}>Revisit demand response</button>
+              {readingMode || attempt.transferAnswer !== null ? <button className="chapter-next" onClick={onNext}>Count the people making those trips</button> : null}
+              <button className="text-button return-action" onClick={() => navigate('demand-response')}>Revisit demand response</button>
             </div>
           </div>
         </section>

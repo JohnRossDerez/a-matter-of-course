@@ -53,7 +53,9 @@ export const demandNotes = (
     </p>
     <p>
       For an example based on observed traffic, see{' '}
-      <a href="https://www.aeaweb.org/articles?id=10.1257/aer.101.6.2616">Duranton and Turner’s study of road provision in U.S. cities</a>.
+      <a href="https://www.aeaweb.org/articles?id=10.1257/aer.101.6.2616" target="_blank" rel="noopener">
+        Duranton and Turner’s study of road provision in U.S. cities
+      </a>.
       The curves here use values chosen for this lesson.
     </p>
   </details>

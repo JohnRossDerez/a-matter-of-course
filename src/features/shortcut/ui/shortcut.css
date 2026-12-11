@@ -31,7 +31,6 @@
 .shortcut-evidence { margin-block: 24px 18px; padding-left: 16px; border-left: 3px solid var(--blue); }
 .shortcut-evidence > :last-child { margin-bottom: 0; }
 .shortcut-source { margin-block: 16px; }
-.shortcut-source summary { min-height: 44px; padding-block: 10px; color: var(--blue); cursor: pointer; }
 .shortcut-source p { margin-bottom: 8px; }
 .shortcut-transfer-table { width: min(100%, 530px); border-collapse: collapse; margin-block: 16px; text-align: left; }
 .shortcut-transfer-table caption { color: var(--muted); text-align: left; font-size: .9rem; margin-bottom: 6px; }

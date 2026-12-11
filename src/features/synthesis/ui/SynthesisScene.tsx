@@ -18,11 +18,11 @@ export function SynthesisScene({ onReopen }: { onReopen: (chapter: ExperimentCha
         <h2 id="synthesis-title" tabIndex={-1}>What would improve this journey?</h2>
         {synthesisIntro}
         {synthesisEvidence}
-        <details className="supporting-evidence">
+        <details className="lesson-prompt">
           <summary>Reopen an experiment</summary>
           <div className="actions">
             {experiments.map(({ chapter, label }) => (
-              <button className="secondary" key={chapter} onClick={() => onReopen(chapter)}>{label}</button>
+              <button className="secondary return-action" key={chapter} onClick={() => onReopen(chapter)}>{label}</button>
             ))}
           </div>
         </details>

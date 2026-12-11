@@ -53,7 +53,10 @@ export function CrossingIllustration() {
           </figcaption>
         </figure>
         <p>
-          At UP Diliman, <a href="https://easts.info/on-line/proceedings/vol.11/pdf/PP1834_H1.pdf">Sigua and colleagues</a>{' '}
+          At UP Diliman,{' '}
+          <a href="https://easts.info/on-line/proceedings/vol.11/pdf/PP1834_H1.pdf" target="_blank" rel="noopener">
+            Sigua and colleagues
+          </a>{' '}
           observed motorcycle discharge at different widths under controlled conditions.
         </p>
       </details>

@@ -53,7 +53,7 @@ export function WaitingExperiment({ attempt, dispatch, readingMode, animate }: {
       <div className="actions">
         <button ref={placeButton} disabled={!readingMode && prediction === null}
           onClick={() => dispatch({ kind: 'place-passenger' })}>Place a passenger</button>
-        <button className="text-button" disabled={sample === null} onClick={() => {
+        <button className="text-button return-action" disabled={sample === null} onClick={() => {
           dispatch({ kind: 'reset-passenger-arrivals' });
           placeButton.current?.focus();
         }}>Reset passenger arrivals</button>

@@ -152,7 +152,7 @@ export function ComparisonScene({
           <div className="empty-evidence" role="status"><p>{unavailableMessage}</p></div>
         )}
         {state.kind !== 'predicting' ? (
-          <button className="text-button" onClick={reset}>{COMPARISON_COPY.reset}</button>
+          <button className="text-button return-action" onClick={reset}>{COMPARISON_COPY.reset}</button>
         ) : null}
       </div>
     </section>

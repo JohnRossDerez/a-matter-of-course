@@ -69,7 +69,7 @@ export function PredictionForm({
         ) : (
           <>
             <button type="button" onClick={onResume}>{PREDICTION_COPY.resume}</button>
-            <button type="button" className="text-button" onClick={reset}>{PREDICTION_COPY.reset}</button>
+            <button type="button" className="text-button return-action" onClick={reset}>{PREDICTION_COPY.reset}</button>
           </>
         )}
       </div>

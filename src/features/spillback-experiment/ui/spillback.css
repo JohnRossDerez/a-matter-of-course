@@ -9,7 +9,6 @@
 .crossing-choices button[aria-pressed="true"] { outline: 2px solid var(--blue); outline-offset: 2px; }
 .crossing-feedback > p { margin-bottom: 8px; }
 .spillback-run { margin: 20px 0; }
-.spillback-run > summary { cursor: pointer; color: var(--blue); font-weight: 600; }
 .spillback-run > p { margin-top: 12px; }
 .spillback-road { max-width: 820px; }
 .spillback-road svg {

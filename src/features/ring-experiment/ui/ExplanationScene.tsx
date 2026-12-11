@@ -47,7 +47,7 @@ export function ExplanationScene({
                   {unlocked ? EXPLANATION_COPY.ready : EXPLANATION_COPY.reading}
                 </p>
                 {unlocked ? (
-                  <button className="text-button" onClick={() => navigate('comparison')}>
+                  <button className="text-button return-action" onClick={() => navigate('comparison')}>
                     {EXPLANATION_COPY.revisit}
                   </button>
                 ) : null}

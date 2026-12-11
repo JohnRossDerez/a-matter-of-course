@@ -30,7 +30,7 @@ export function PassengerChapter({ readingMode, animate, activeScene, navigate, 
             <CrossingIllustration />
             <div className="actions">
               <button onClick={() => navigate('passenger-waiting')}>Follow a passenger to the stop</button>
-              <button className="text-button" onClick={onBack}>Revisit responsive demand</button>
+              <button className="text-button return-action" onClick={onBack}>Revisit responsive demand</button>
             </div>
           </div>
         </section>
@@ -45,7 +45,7 @@ export function PassengerChapter({ readingMode, animate, activeScene, navigate, 
               {readingMode || canOpenPassengerTransfer(attempt) ? (
                 <button onClick={() => navigate('passenger-transfer')}>Compare two new timetables</button>
               ) : null}
-              <button className="text-button" onClick={() => navigate('passenger-crossing')}>Revisit the crossing count</button>
+              <button className="text-button return-action" onClick={() => navigate('passenger-crossing')}>Revisit the crossing count</button>
             </div>
           </div>
         </section>
@@ -58,8 +58,8 @@ export function PassengerChapter({ readingMode, animate, activeScene, navigate, 
               animate={animate && activeScene === 'passenger-transfer'} />
             {synthesisAvailable ? synthesisTransition : null}
             <div className="actions">
-              {synthesisAvailable ? <button onClick={onNext}>Continue to synthesis</button> : null}
-              <button className="text-button" onClick={() => navigate('passenger-waiting')}>Revisit the waiting experiment</button>
+              {synthesisAvailable ? <button className="chapter-next" onClick={onNext}>Continue to synthesis</button> : null}
+              <button className="text-button return-action" onClick={() => navigate('passenger-waiting')}>Revisit the waiting experiment</button>
             </div>
           </div>
         </section>

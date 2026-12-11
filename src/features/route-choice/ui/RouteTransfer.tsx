@@ -9,7 +9,12 @@ import {
 
 type PendingSelection = Exclude<TransferEvent, { kind: 'retry' }>;
 
-export function RouteTransfer({ readingMode, animate }: { readingMode: boolean; animate: boolean }) {
+export function RouteTransfer({ readingMode, animate, onNext, onRevisit }: {
+  readingMode: boolean;
+  animate: boolean;
+  onNext: () => void;
+  onRevisit: () => void;
+}) {
   const [attempt, dispatch] = useReducer(transitionTransfer, initialTransferAttempt);
   const [pending, setPending] = useState<PendingSelection | null>(null);
   const question = useRef<HTMLLegendElement>(null);
@@ -21,6 +26,7 @@ export function RouteTransfer({ readingMode, animate }: { readingMode: boolean; 
   const pendingAnswer = pending?.kind === 'submit-switch-answer' ? pending : null;
   const groupFeedback = groupOptions.find(option => option.id === submittedReason)?.feedback;
   const switchFeedback = switchOptions.find(option => option.id === submittedAnswer)?.feedback;
+  const showShortcutHandoff = readingMode || attempt.kind === 'complete';
   const reveal = animate ? { opacity: 0, y: 6 } : false;
 
   function retry() {
@@ -98,7 +104,13 @@ export function RouteTransfer({ readingMode, animate }: { readingMode: boolean; 
           {switchEvidence}
         </motion.div>
       ) : null}
-      {submittedReason !== null ? <button className="secondary" onClick={retry}>Retry transfer</button> : null}
+      {submittedReason !== null ? <button className="secondary return-action" onClick={retry}>Retry transfer</button> : null}
+      <div className="actions">
+        <button className={showShortcutHandoff ? 'chapter-next' : 'secondary'} onClick={onNext}>
+          {showShortcutHandoff ? 'Try a shortcut' : 'Skip to the shortcut'}
+        </button>
+        <button className="text-button return-action" onClick={onRevisit}>Revisit the group move</button>
+      </div>
     </>
   );
 }

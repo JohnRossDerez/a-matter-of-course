@@ -59,7 +59,7 @@ export function RouteChoiceChapter({ readingMode, animate, activeScene, navigate
             {roadRule}
             <div className="actions">
               <button onClick={() => navigate('route-traveler')}>Compare two roads</button>
-              <button className="text-button" onClick={onBack}>Revisit the green light</button>
+              <button className="text-button return-action" onClick={onBack}>Revisit the green light</button>
             </div>
           </div>
         </section>
@@ -91,7 +91,7 @@ export function RouteChoiceChapter({ readingMode, animate, activeScene, navigate
               {readingMode || switchAnswer !== null ? (
                 <button onClick={() => navigate('route-group')}>Move a group</button>
               ) : null}
-              <button className="text-button" onClick={() => navigate('route-road')}>Revisit one road</button>
+              <button className="text-button return-action" onClick={() => navigate('route-road')}>Revisit one road</button>
             </div>
           </div>
         </section>
@@ -124,7 +124,7 @@ export function RouteChoiceChapter({ readingMode, animate, activeScene, navigate
               {readingMode || flowOnB > 0 ? (
                 <button onClick={() => navigate('route-transfer')}>Try another pair of roads</button>
               ) : null}
-              <button className="text-button" onClick={() => navigate('route-traveler')}>Revisit the individual choice</button>
+              <button className="text-button return-action" onClick={() => navigate('route-traveler')}>Revisit the individual choice</button>
             </div>
           </div>
         </section>
@@ -133,11 +133,8 @@ export function RouteChoiceChapter({ readingMode, animate, activeScene, navigate
         <section id="route-transfer" className="scene route-scene" aria-labelledby="route-transfer-title">
           <div className="scene-inner">
             <h2 id="route-transfer-title" tabIndex={-1}>Try another pair of roads</h2>
-            <RouteTransfer readingMode={readingMode} animate={animate && activeScene === 'route-transfer'} />
-            <div className="actions">
-              <button onClick={onNext}>Try a shortcut</button>
-              <button className="text-button" onClick={() => navigate('route-group')}>Revisit the group move</button>
-            </div>
+            <RouteTransfer readingMode={readingMode} animate={animate && activeScene === 'route-transfer'}
+              onNext={onNext} onRevisit={() => navigate('route-group')} />
           </div>
         </section>
       </div>

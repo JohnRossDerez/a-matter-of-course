@@ -35,7 +35,6 @@
 .demand-table th, .demand-table td { padding: 8px 10px 8px 0; border-bottom: 1px solid #e2eaf2; }
 .demand-table td { font-variant-numeric: tabular-nums; }
 .demand-notes { margin-block: 12px 18px; }
-.demand-notes summary { min-height: 44px; padding-block: 10px; color: var(--blue); cursor: pointer; }
 
 @media (min-width: 850px) {
   .demand-workbench { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 34%); gap: 28px; align-items: start; }

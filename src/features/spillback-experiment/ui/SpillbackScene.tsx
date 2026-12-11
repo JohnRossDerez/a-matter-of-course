@@ -20,13 +20,11 @@ export function SpillbackScene({ animate, readingMode, onOpenGuided, onBack, onN
     <section id="spillback" className="scene spillback-scene" aria-labelledby="spillback-title">
       <div className="scene-inner">
         {spillbackIntroduction}
-        {readingMode ? (
-          <div className="actions">
-            <button onClick={onOpenGuided}>Open Chapter 2 in guided mode</button>
-          </div>
-        ) : null}
+        <div className="actions">
+          {readingMode ? <button onClick={onOpenGuided}>Open Chapter 2 in guided mode</button> : null}
+          <button className="text-button return-action" onClick={onBack}>Back to Chapter 1</button>
+        </div>
         <RoadExperiment animate={animate} readingMode={readingMode} onNext={onNext} />
-        <button className="text-button" onClick={onBack}>Return to the ring</button>
       </div>
     </section>
   );
@@ -83,9 +81,9 @@ function RoadExperiment({ animate, readingMode, onNext }: {
           </button>
         ) : null}
         {!readingMode && showTransfer ? (
-          <button className="secondary" onClick={onNext}>Compare two routes</button>
+          <button className="secondary" onClick={onNext}>Skip to route choice</button>
         ) : null}
-        {experiment.latest.kind !== 'open' ? <button className="text-button" onClick={reset}>Reset experiment</button> : null}
+        {experiment.latest.kind !== 'open' ? <button className="text-button return-action" onClick={reset}>Reset experiment</button> : null}
       </div>
       <details className="spillback-run">
         <summary>Where are the vehicles?</summary>
@@ -99,14 +97,16 @@ function RoadExperiment({ animate, readingMode, onNext }: {
       <div hidden={!showTransfer}>
         {spillbackExplanation}
         <BusJunction answer={busAnswer} readingMode={readingMode} onAnswer={setBusAnswer} />
-        <details className="spillback-run">
-          <summary>Compare two low-flow junctions</summary>
+        <details className="lesson-prompt">
+          <summary>Why are so few vehicles crossing both junctions?</summary>
           <p>Both signals are green. The counter at each junction shows the same crossing rate.</p>
           <CrossingComparison readingMode={readingMode} />
         </details>
         {routeChoiceHandoff}
         <div className="actions">
-          <button onClick={onNext}>Compare two routes</button>
+          <button className={readingMode || busAnswer !== null ? 'chapter-next' : 'secondary'} onClick={onNext}>
+            Continue to Chapter 3
+          </button>
         </div>
       </div>
     </>

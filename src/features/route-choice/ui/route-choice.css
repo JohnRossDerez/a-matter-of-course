@@ -13,7 +13,6 @@
 .route-measures dd:first-of-type { font-size: 1.35rem; font-weight: 650; font-variant-numeric: tabular-nums; }
 .route-measures dd:last-of-type { font-size: .88rem; }
 .route-terms { margin-bottom: 16px; }
-.route-terms summary { color: var(--blue); cursor: pointer; }
 .route-terms p { margin-top: 10px; }
 .route-scene form { max-width: 690px; }
 .route-scene form > button { margin: 12px 0 8px; }

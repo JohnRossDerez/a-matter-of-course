@@ -88,8 +88,8 @@ export function TransferScene({
                   <>
                     {openRoadHandoff}
                     <div className="actions">
-                      <button onClick={continueToOpenRoad}>Try the open road</button>
-                      <button className="secondary" onClick={() => dispatch({ kind: 'TransferRetried' })}>
+                      <button className="chapter-next" onClick={continueToOpenRoad}>Try the open road</button>
+                      <button className="secondary return-action" onClick={() => dispatch({ kind: 'TransferRetried' })}>
                         {assessmentCopy.retry}
                       </button>
                     </div>
@@ -103,17 +103,17 @@ export function TransferScene({
           </div>
         </div>
         {attempt ? (
-          <button className="text-button" onClick={() => navigate('explanation')}>
+          <button className="text-button return-action" onClick={() => navigate('explanation')}>
             {TRANSFER_COPY.revisit}
           </button>
         ) : null}
         {state.kind !== 'predicting' ? (
-          <button className="text-button" onClick={reset}>{TRANSFER_COPY.reset}</button>
+          <button className="text-button return-action" onClick={reset}>{TRANSFER_COPY.reset}</button>
         ) : null}
         {complete || (readingMode && !feedback) ? (
           <div className="actions">
             {openRoadHandoff}
-            <button onClick={onOpenRoad}>Try the open road</button>
+            <button className="chapter-next" onClick={onOpenRoad}>Try the open road</button>
           </div>
         ) : null}
       </div>

@@ -13,7 +13,6 @@
 .passenger-crossing-modes svg { display: block; width: 100%; }
 .passenger-crossing-people { color: var(--blue); font-weight: 620; }
 .passenger-notes { margin-block: 14px 18px; }
-.passenger-notes summary { min-height: 44px; padding-block: 10px; color: var(--blue); cursor: pointer; }
 .passenger-notes > :last-child { margin-bottom: 0; }
 .motorcycle-width { margin-block: 6px 12px; }
 .motorcycle-width svg { display: block; width: min(100%, 300px); }

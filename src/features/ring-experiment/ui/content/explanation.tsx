@@ -52,9 +52,11 @@ export const modelNotes = (
         s* = s₀ + max(0, vT + vΔv / (2√(ab)))
       </p>
       <p className="note">
-        <a href="https://traffic-simulation.de/info/info_IDM.html">IDM description</a>
+        <a href="https://traffic-simulation.de/info/info_IDM.html" target="_blank" rel="noopener">IDM description</a>
         {' ? '}
-        <a href="https://ir.library.osaka-u.ac.jp/repo/ouka/all/93262/NewJPhys_10_033001.pdf">Sugiyama ring experiment</a>
+        <a href="https://ir.library.osaka-u.ac.jp/repo/ouka/all/93262/NewJPhys_10_033001.pdf" target="_blank" rel="noopener">
+          Sugiyama ring experiment
+        </a>
       </p>
     </details>
   </aside>
